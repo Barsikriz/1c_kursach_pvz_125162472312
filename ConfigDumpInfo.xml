@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.11">
+	<ConfigVersions>
+		<Metadata name="Catalog.ПВЗ" id="9efcf9a5-3a58-4ef1-a2bb-98fb321fb369" configVersion="ebfaa2bf78ef174eb75db34b9033eee000000000">
+			<Metadata name="Catalog.ПВЗ.Attribute.ВремяНачалаРаботы" id="1e5ba00d-47dc-4bd1-80b2-933f323d0fe2"/>
+			<Metadata name="Catalog.ПВЗ.Attribute.ВремяОкончанияРаботы" id="5883f4c3-1e6b-4bf5-99aa-f485adaca430"/>
+			<Metadata name="Catalog.ПВЗ.Attribute.ПропускнаяСпособность" id="6ca66894-5382-497d-9439-05fc2a3596f2"/>
+			<Metadata name="Catalog.ПВЗ.Attribute.КодПВЗ" id="c6282c92-7421-4990-9ae5-5a8fe554f235"/>
+			<Metadata name="Catalog.ПВЗ.Attribute.Адрес" id="ea6ed2d5-d456-45f7-9002-e49c3577891b"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары" id="661367b5-6a6e-4829-9e4e-0a465a6e9644" configVersion="add564befb3b2843bbe734d133f9f86600000000">
+			<Metadata name="Catalog.Товары.Attribute.Цена" id="0367ac9d-20df-43a9-b1fe-630be3505154"/>
+		</Metadata>
+		<Metadata name="CommonModule.РаботаСФайлами" id="74f8813a-778b-451f-9b12-098a181b7936" configVersion="05d2aa2cac072040bfda5708df02016e00000000"/>
+		<Metadata name="CommonModule.РаботаСФайлами.Module" id="74f8813a-778b-451f-9b12-098a181b7936.0" configVersion="9c48e8e50b6e3148b1ed1c68503986a500000000"/>
+		<Metadata name="Configuration.Конфигурация" id="95e64eb6-4f84-4242-be80-6ac27183a10e" configVersion="0fefa17f49c2274d8e6477096e192ec200000000"/>
+		<Metadata name="InformationRegister.ОперацииПВЗ" id="0f11ba5b-3600-4c3e-a687-92645603b295" configVersion="bfeb8f3e2eba2649a889da3a6733172c00000000">
+			<Metadata name="InformationRegister.ОперацииПВЗ.Attribute.DeliveryItemID" id="20d1b8b1-bddd-47fd-8845-913fe256403b"/>
+			<Metadata name="InformationRegister.ОперацииПВЗ.Resource.Действие" id="8a06ac52-d93c-4f13-ace9-79bea6cedc82"/>
+			<Metadata name="InformationRegister.ОперацииПВЗ.Dimension.Товар" id="9b7c44f1-e35b-4cd3-9ba6-8cbc3501870d"/>
+			<Metadata name="InformationRegister.ОперацииПВЗ.Resource.Количество" id="dcef9913-c02a-4490-8761-f75f5805188a"/>
+			<Metadata name="InformationRegister.ОперацииПВЗ.Dimension.ПВЗ" id="dd8a02e3-4e1e-4985-8808-ea460418035f"/>
+		</Metadata>
+		<Metadata name="InformationRegister.Перенаправления" id="1a2ebadb-4eba-4594-bdfa-44450c595dab" configVersion="e22c1a2aae6dc14fa313161b985b376d00000000">
+			<Metadata name="InformationRegister.Перенаправления.Dimension.Коробка" id="15eea831-dbed-4ba8-85e6-5f8f03de79ac"/>
+			<Metadata name="InformationRegister.Перенаправления.Attribute.DeliveryItemID" id="2c89c052-7141-4abe-9095-32a512c6a9f8"/>
+			<Metadata name="InformationRegister.Перенаправления.Dimension.ДатаПеренаправления" id="38cc7411-3e58-43fc-a09d-226392dc7ec2"/>
+			<Metadata name="InformationRegister.Перенаправления.Resource.НоваяПоставка" id="d6533e5e-ce8f-4beb-9a74-e23ad00b0334"/>
+			<Metadata name="InformationRegister.Перенаправления.Resource.СтараяПоставка" id="ec2ac8b3-6a97-45a4-b6d8-e83e2d3ae5fd"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="e8d33547-c46d-4aa7-9a75-771dafa22f3c" configVersion="069753653e432442bf4771f8a316ffdc00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
